@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f766e" />
+    <meta name="description" content="MedCore Hospital ERP System" />
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <title>MedCore ERP — Hospital Management</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: 'Outfit', sans-serif; background: #050e12; color: #e2f0f0; }
+      #root { min-height: 100vh; }
+      .app-loading {
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        height: 100vh; gap: 16px;
+        background: radial-gradient(ellipse at 30% 30%, rgba(20,184,166,0.06), transparent 60%),
+                    radial-gradient(ellipse at 70% 70%, rgba(245,158,11,0.04), transparent 50%), #050e12;
+      }
+      .loading-logo { font-size: 48px; animation: pulse 2s infinite; }
+      .loading-text { font-size: 20px; font-weight: 700; color: #14b8a6; letter-spacing: -0.3px; }
+      .loading-sub { font-size: 13px; color: #64748b; }
+      .loading-bar { width: 200px; height: 3px; background: #0a1820; border-radius: 2px; overflow: hidden; margin-top: 8px; }
+      .loading-fill { height: 100%; background: linear-gradient(90deg, #0f766e, #14b8a6); border-radius: 2px; animation: load 1.5s ease-in-out infinite; }
+      @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.6} }
+      @keyframes load { 0%{width:0%} 70%{width:100%} 100%{width:100%} }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <div class="app-loading">
+        <div class="loading-logo">⚕️</div>
+        <div class="loading-text">MedCore ERP</div>
+        <div class="loading-sub">Hospital Management System</div>
+        <div class="loading-bar"><div class="loading-fill"></div></div>
+      </div>
+    </div>
+  </body>
+</html>

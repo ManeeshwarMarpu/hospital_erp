@@ -1,0 +1,10 @@
+.app { display:flex;height:100vh;position:relative; }
+.main { flex:1;display:flex;flex-direction:column;overflow:hidden; }
+.content { flex:1;overflow-y:auto;padding:24px; }
+
+body::before {
+  content:'';position:fixed;inset:0;
+  background:radial-gradient(ellipse at 20% 20%,rgba(20,184,166,0.04) 0%,transparent 60%),
+             radial-gradient(ellipse at 80% 80%,rgba(245,158,11,0.03) 0%,transparent 50%);
+  pointer-events:none;z-index:0;
+}
